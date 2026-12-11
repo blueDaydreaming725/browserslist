@@ -1,0 +1,19 @@
+test/config.test.js
+  s_6d892a96bf1303::t_b786ad5ce1ebf4 74-126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.54-trip",
+  "base_commit_sha": "e05e10f016bd3f8a5092d2f5d1bc728e52b62b74",
+  "prompts": {},
+  "sessions": {
+    "s_6d892a96bf1303": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "729d0698-6a61-4f74-ac03-e15932cb3ec3",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "yuxuan.weng <wengyx@trip.com>"
+    }
+  }
+}
